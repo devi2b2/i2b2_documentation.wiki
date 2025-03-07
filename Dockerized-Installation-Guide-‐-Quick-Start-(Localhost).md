@@ -3,12 +3,12 @@
 
 ### Prerequisites:
 
-Operating System: Ubuntu 
+   * Operating System: Ubuntu 
 
- Software Requirements: 
- * Git 
- * Docker 
- * Docker-compose
+   * Software Requirements: 
+     * Git 
+     * Docker 
+     * Docker-compose
 
 
 ### Setup Instructions:
@@ -28,9 +28,9 @@ Operating System: Ubuntu
 
      `docker-compose up -d i2b2-web` 
 
-   * This command will start the i2b2 Postgres, Web & Wildfly container in detached mode. 
+   * This command will start the i2b2 Postgres, Web & Wildfly containers in detached mode. 
 
-4. Wait for Initialization Give the container a few moments to initialize and for WildFly to start up completely. 
+4. Wait for Initialization, Give the container a few moments to initialize and for WildFly to start up completely. 
 
 5. Access the i2b2 Web Application 
 Open your preferred web browser and navigate to: 
@@ -43,3 +43,40 @@ Use the following default credentials to log in:
 > Username: demo 
 
 > Password: demouser
+
+
+***
+
+### Troubleshooting Guide:
+* Check all the containers are running – (Web, WildFly, Postgres)
+ 
+  `docker ps `
+
+* To check logs of docker container 
+
+  `docker logs -f <container_name>`
+
+* To stop all the running docker containers
+
+  `docker-compose stop`
+
+* To start all the docker containers
+
+  `docker-compose start`
+
+***
+
+**To Start the fresh installation**
+
+* clean all the containers and volumes (This deletes all the docker containers and volumes)
+
+  `docker rm  -f $(docker ps -a -q)`
+
+  `docker volume rm $(docker volume ls -q)`
+
+
+* Create and Start the docker containers
+
+   `cd i2b2-docker/pg`
+
+   `docker compose up -d`
