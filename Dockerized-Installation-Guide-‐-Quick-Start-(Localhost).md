@@ -18,26 +18,28 @@ Operating System: Ubuntu
    `git clone https://github.com/i2b2/i2b2-docker.git`
 
 2. Navigate to the Repository Directory 
-`cd i2b2-docker/` 
+
+   `cd i2b2-docker/` 
 
 3. Start the i2b2 Containers 
-* Change directory to the pg folder and start the containers using Docker Compose: 
+   * Change directory to the pg folder and start the containers using Docker Compose: 
 
-   `cd pg `
+     `cd pg `
 
-   `docker-compose up -d i2b2-web` 
+     `docker-compose up -d i2b2-web` 
 
-* This command will start the i2b2 Postgres, Web & Wildfly container in detached mode. 
+   * This command will start the i2b2 Postgres, Web & Wildfly container in detached mode. 
 
-4.Wait for Initialization Give the container a few moments to initialize and for WildFly to start up completely. 
+4. Wait for Initialization Give the container a few moments to initialize and for WildFly to start up completely. 
 
-5.Access the i2b2 Web Application 
+5. Access the i2b2 Web Application 
 Open your preferred web browser and navigate to: 
 > http://localhost/webclient
 
-6.Log In to the Application (make sure port 80 is forwarded) 
+6. Log In to the Application (make sure port 80 is forwarded) 
 
 Use the following default credentials to log in: 
 
 > Username: demo 
+
 > Password: demouser
