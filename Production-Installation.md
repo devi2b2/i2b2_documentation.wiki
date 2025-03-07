@@ -1,28 +1,28 @@
-* This section guides you through the process of deploying i2b2 in a production environment.
+* This section provides guidance on deploying i2b2 in a production environment, assuming you are using a PostgreSQL database on a remote production server.
 
 1. ### Setting up subnets in the cloud
 
 --demo
 
-2. ### Setting up Postgresql DB
+2. ### Setting up PostgreSQL DB
 
-   * Follow the below guidelines to setup postgresql DB
+   * Follow the below guidelines to setup PostgreSQL DB
 
      > https://community.i2b2.org/wiki/display/getstarted/Chapter+3.+Data+Installation 
 
 3. ### Deploying Client Containers and Database Connectivity
 
-   * This section details the steps for deploying the i2b2 web client, Wildfly service using Docker, connecting it to a pre-configured production PostgreSQL database. 
+   * This section provides guidance for deploying the i2b2 web client, Wildfly service using Docker and connecting them to a pre-configured production PostgreSQL database. 
    * Clone the i2b2-docker Repository (if not already cloned):
 
      `git clone https://github.com/i2b2/i2b2-docker.git`
 
    * Navigate to the i2b2-docker Directory:
 
-`cd i2b2-docker`
+     `cd i2b2-docker`
 
 * Checkout the Branch: 
-  * Checkout to the branch that contains only the web client (Wildfly) service. 
+  * Checkout to the branch that contains only the web client and WildFly service. 
 
      `git checkout release-v1.8.1a.0001_prod_db`
 
