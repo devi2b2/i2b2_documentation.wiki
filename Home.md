@@ -1,6 +1,6 @@
 # **i2b2 Documentation**
 
-## Getting Started
+### Getting Started
 
 
 - [Quick Start - Demo install](./Quick-start-‐-Demo-install)
