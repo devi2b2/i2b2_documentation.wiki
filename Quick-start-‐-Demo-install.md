@@ -1,4 +1,4 @@
-# i2b2 Docker Installation Guide - Localhost
+# Quick Start - Demo install
 
 This guide provides step-by-step instructions for installing i2b2 using Docker. It is intended for users setting up a fresh i2b2 instance.
 
