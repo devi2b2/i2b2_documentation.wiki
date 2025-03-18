@@ -3,8 +3,8 @@
 ### Getting Started
 
 
-- [Quick Start - Demo install](./Quick-start-‐-Demo-install)
+- [Quick Start - Demo install](./Quick-Start)
 - [Production Install](./Production-Install)
-- [Upgrading i2b2](./i2b2-Upgrade)
+- [i2b2 Upgrade](./i2b2-Upgrade)
 - [i2b2 Administration](./i2b2-Admin-Module)
 - [Developers](./Developers)
