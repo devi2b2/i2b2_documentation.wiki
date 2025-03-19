@@ -6,7 +6,7 @@ This guide provides instructions for deploying i2b2 in a production environment,
 
 ## 1. Setting up Subnets in the Cloud
 
-*temp*
+*Setting up Subnets in the Cloud*
 
 ---
 
@@ -74,6 +74,27 @@ docker-compose up -d i2b2-web
   ```
 
 - Access the i2b2 web client in your browser using the appropriate production URL and port.
+
+---
+
+
+## 4. Custom Configuration
+
+- Update the database lookup tables in i2b2hive
+
+   - update crc_db_lookup set c_db_fullschema = 'i2b2demodata'
+
+   - update work_db_lookup set c_db_fullschema = 'i2b2workdata'
+
+   - update ont_db_lookup set c_db_fullschema = 'i2b2metadata'
+
+- Update the wildfly URL in Database
+
+   - File location:  /i2b2/i2b2-data/edu.harvard.i2b2.data/Release_1-8/NewInstall/Pmdata/scripts/demo/pm_access_insert_data.sql
+
+   - Required variables: $I2B2_WILDFLY_HOST:$I2B2_WILDFLY_PORT
+
+   - Sed command: sed -i "s/localhost:9090/$I2B2_WILDFLY_HOST:$I2B2_WILDFLY_PORT/g" /i2b2/i2b2-data/edu.harvard.i2b2.data/Release_1 -8/NewInstall/Pmdata/scripts/demo/pm_access_insert_data.sql
 
 ---
 
