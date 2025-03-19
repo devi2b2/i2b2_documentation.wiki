@@ -80,7 +80,7 @@ docker-compose up -d i2b2-web
 
 ## 4. Custom Configuration
 
-- Update the database lookup tables in i2b2hive
+Update the database lookup tables in i2b2hive
 
    - update crc_db_lookup set c_db_fullschema = 'i2b2demodata'
 
@@ -88,7 +88,7 @@ docker-compose up -d i2b2-web
 
    - update ont_db_lookup set c_db_fullschema = 'i2b2metadata'
 
-- Update the wildfly URL in Database
+Update the wildfly URL in Database
 
    - File location:  /i2b2/i2b2-data/edu.harvard.i2b2.data/Release_1-8/NewInstall/Pmdata/scripts/demo/pm_access_insert_data.sql
 
