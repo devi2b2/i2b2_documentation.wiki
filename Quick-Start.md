@@ -42,16 +42,16 @@ Change to the `pg` directory and start the containers using Docker Compose:
 
 ```sh
 cd pg
-docker-compose up -d i2b2-web
+docker-compose up -d i2b2-webclient
 ```
 
-This command starts the **Postgres**, **Web**, and **WildFly** containers in detached mode.
+This command starts the **Postgres Database**, **Webclient**, and **Core Server** containers in detached mode.
 
 ### Step 4: Wait for Initialization
 
-Allow a few moments for the containers to initialize and for **WildFly** to start completely.
+Allow a few moments for the containers to initialize and for **Core Server** to start completely.
 
-### Step 5: Access the i2b2 Web Application
+### Step 5: Access the i2b2 Webclient Application
 
 Open your preferred web browser and navigate to:
 
@@ -72,7 +72,7 @@ Ensure port **80** is forwarded, then use the default credentials:
 
 ### Verify Running Containers
 
-Check whether all necessary containers (**Web, WildFly, Postgres**) are running:
+Check whether all necessary containers (**Webclient, Core Server, Postgres**) are running:
 
 ```sh
 docker ps

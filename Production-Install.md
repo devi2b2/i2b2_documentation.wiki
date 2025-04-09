@@ -20,7 +20,7 @@ Follow the official i2b2 guide to set up the PostgreSQL database:
 
 ## 3. Deploying Client Containers and Database Connectivity
 
-This section provides guidance for deploying the i2b2 web client and WildFly service using Docker while connecting them to a pre-configured production PostgreSQL database.
+This section provides guidance for deploying the i2b2 web client and Core Server service using Docker while connecting them to a pre-configured production PostgreSQL database.
 
 ### Step 1: Clone the Repository
 
@@ -38,10 +38,10 @@ cd i2b2-docker
 
 ### Step 3: Checkout the Production Branch
 
-Checkout the branch that contains only the web client and WildFly service.
+Checkout the branch that contains only the web client and Core Server service.
 
 ```sh
-git checkout release-v1.8.1a.0001_prod_db
+git checkout release-v1.8.1a.0001_prod_db_foundation
 ```
 
 ### Step 4: Configure the Database
@@ -57,20 +57,20 @@ Ensure that the PostgreSQL production database is already set up and running.
   - **Database Name**
   - **Schema Name**
 
-### Step 5: Start the Web and WildFly Containers
+### Step 5: Start the Webclient and Core Server Containers
 
 Run the following command to start the containers:
 
 ```sh
-docker-compose up -d i2b2-web
+docker-compose up -d i2b2-webclient
 ```
 
 ### Step 6: Verify the Deployment
 
-- Check if the WildFly container has started successfully:
+- Check if the Core Server container has started successfully:
 
   ```sh
-  docker-compose logs WildFly
+  docker-compose logs i2b2-core-server
   ```
 
 - Access the i2b2 web client in your browser using the appropriate production URL and port.
@@ -88,7 +88,7 @@ Update the database lookup tables in i2b2hive
 
    - update ont_db_lookup set c_db_fullschema = 'i2b2metadata'
 
-Update the wildfly URL in Database
+Update the Core Server URL in Database
 
    - File location:  /i2b2/i2b2-data/edu.harvard.i2b2.data/Release_1-8/NewInstall/Pmdata/scripts/demo/pm_access_insert_data.sql
 
