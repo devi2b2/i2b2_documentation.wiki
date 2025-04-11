@@ -19,8 +19,8 @@ cd i2b2-docker
 Ensure you are checking out the correct branch based on your installation type.
 
 **Options:**  
-- **Localhost deployment**  
-- **Production/Remote database deployment**  
+- **Localhost deployment**  tag = <version>
+- **Production/Remote database deployment** tag = <version>_production  
 
 Execute the following commands:
 
@@ -53,19 +53,19 @@ docker-compose pull
 
 ## Step 5: Start the Updated Containers
 
-Restart the i2b2 Web and WildFly containers:
+Restart the i2b2 Webclient and Core Server containers:
 
 ```sh
-docker-compose up -d i2b2-web
+docker-compose up -d i2b2-webclient
 ```
 
 ---
 
 ## Step 6: Wait for Initialization
 
-Allow a few moments for the containers to initialize and for **WildFly** to start completely.
+Allow a few moments for the containers to initialize and for **Core Server** to start completely.
 
-For troubleshooting, refer to the [Troubleshooting Guide](https://github.com/devi2b2/i2b2_documentation/wiki/i2b2-Docker-installation-Guide-%E2%80%90-Localhost#troubleshooting-guide).
+For troubleshooting, refer to the Troubleshooting Guide on Quick Start page.
 
 ---
 

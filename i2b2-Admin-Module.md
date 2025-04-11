@@ -1,4 +1,4 @@
-# i2b2 Administration Module Documentation
+# i2b2 Administration Module Guide
 
 The official documentation for the **i2b2 Administration Module** is available in the following PDF:
 

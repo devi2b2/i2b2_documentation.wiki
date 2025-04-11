@@ -1,4 +1,4 @@
-# Quick Start - Demo install
+# Quick Start - Demo install Guide
 
 This guide provides step-by-step instructions for installing i2b2 using Docker. It is intended for users setting up a fresh i2b2 instance.
 
@@ -11,6 +11,8 @@ Ensure that your system meets the following requirements before proceeding with 
 ### Operating System
 
 - **Ubuntu** (Recommended)
+- **Windows** 
+
 
 ### Software Requirements
 
@@ -53,7 +55,7 @@ Allow a few moments for the containers to initialize and for **Core Server** to 
 
 ### Step 5: Access the i2b2 Webclient Application
 
-Open your preferred web browser and navigate to:
+Ensure port **80** is forwarded then Open your preferred web browser and navigate to:
 
 ```
 http://localhost/webclient
@@ -61,7 +63,7 @@ http://localhost/webclient
 
 ### Step 6: Log In to the Application
 
-Ensure port **80** is forwarded, then use the default credentials:
+Use the default credentials:
 
 - **Username:** `demo`
 - **Password:** `demouser`
